@@ -129,7 +129,7 @@ SU_PASSWORD="password"
 
 ---
 
-### 3️⃣ Database Migrations
+### Database Migrations
 
 Initialize and upgrade the database schema:
 
@@ -146,7 +146,7 @@ alembic upgrade head
 
 ---
 
-### 4️⃣ Seed Roles, Permissions & Admin User
+### Seed Roles, Permissions & Admin User
 
 ```bash
 python -c "from app.seed import *"
@@ -156,7 +156,7 @@ This creates the initial permissions, default roles, and a **superuser** using c
 
 ---
 
-### 5️⃣ Run the Server
+### Run the Server
 
 ```bash
 uvicorn app.main:app --reload
@@ -205,7 +205,7 @@ report:create, report:view, report:update, report:delete
 
 ---
 
-## 🔧 Configuration Summary
+## Configuration Summary
 
 * `SECRET_KEY` → strong key for JWT signing
 * `ACCESS_TOKEN_EXPIRE_MINUTES` → token lifetime
