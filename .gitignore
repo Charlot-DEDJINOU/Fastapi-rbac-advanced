@@ -1,0 +1,80 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+*.manifest
+*.spec
+
+# ----------------------------
+# Virtual environment
+# ----------------------------
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# ----------------------------
+# SQLite
+# ----------------------------
+*.db
+*.sqlite3
+
+# ----------------------------
+# Alembic
+# ----------------------------
+alembic/versions/*.py
+!alembic/versions/.gitkeep
+
+# ----------------------------
+# Environment / Config
+# ----------------------------
+.env
+.env.*
+*.ini
+*.yaml
+*.yml
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+logs/
+log/
+debug.log
+
+# ----------------------------
+# IDEs / Editors
+# ----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# ----------------------------
+# Testing / Coverage
+# ----------------------------
+.coverage
+htmlcov/
+.coverage.*
+.cache/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ----------------------------
+# OS Files
+# ----------------------------
+.DS_Store
+Thumbs.db
